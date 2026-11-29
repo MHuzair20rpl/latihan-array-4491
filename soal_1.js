@@ -9,6 +9,7 @@ const daftarSiswa = [
 const nilaiUjian = [
     85,
     90,
+    95,
     78,
     88
 ];
