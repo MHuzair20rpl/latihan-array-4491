@@ -4,7 +4,7 @@
 
 - **Nama:** M. Huzair Wahyudi
 - **Kelas:** XI RPL 2
-- **NIS: 4491
+- **NIS:** 4491
 - **Sekolah:** SMKN 4 Tanjungpinang
 
 ## Deskripsi
